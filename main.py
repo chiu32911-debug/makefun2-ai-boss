@@ -2,7 +2,8 @@
 
 from pathlib import Path
 
-ENTRY = 'Hire me: I prompt clearly, verify every output, and never blame the model in the post-mortem.'
+# The one-line entry, exactly as judged.
+ENTRY = "Hire me: I prompt clearly, verify every output, and never blame the model in the post-mortem."
 
 
 def main() -> None:
