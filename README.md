@@ -7,3 +7,5 @@ Run it:
 ```bash
 python3 main.py
 ```
+
+`main.py` writes the line to `/output/entry.txt` and prints it.
